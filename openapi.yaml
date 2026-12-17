@@ -375,6 +375,117 @@ paths:
               schema:
                 $ref: '#/components/schemas/Referensdata'
 
+  /kanaltyp:
+    get:
+      tags: [ ReferensdataController ]
+      operationId: getKanaltyper
+      summary: Hämta kanaltyper
+      description: Hämta kanaltyper
+      responses:
+        '200':
+          description: Förfrågan genomförd OK
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Referensdata'
+
+  /kanaltyp/{referensdata_id}:
+    get:
+      tags: [ ReferensdataController ]
+      operationId: getKanaltyp
+      summary: Hämta kanaltyp
+      description: Hämta kanaltyp
+      parameters:
+        - name: referensdata_id
+          in: path
+          required: true
+          description: Unikt ID för referensdata
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Förfrågan genomförd OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Referensdata'
+
+  /handelsestatustyp:
+    get:
+      tags: [ ReferensdataController ]
+      operationId: getHandelsestatustyper
+      summary: Hämta händelsestatustyper
+      description: Hämta händelsestatustyper
+      responses:
+        '200':
+          description: Förfrågan genomförd OK
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Referensdata'
+
+  /handelsestatustyp/{referensdata_id}:
+    get:
+      tags: [ ReferensdataController ]
+      operationId: getHandelsestatustyp
+      summary: Hämta händelsestatustyp
+      description: Hämta händelsestatustyp
+      parameters:
+        - name: referensdata_id
+          in: path
+          required: true
+          description: Unikt ID för referensdata
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Förfrågan genomförd OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Referensdata'
+
+  /uppgiftlamnandetyp:
+    get:
+      tags: [ ReferensdataController ]
+      operationId: getUppgiftlamnandetyper
+      summary: Hämta uppgiftlämnandetyper
+      description: Hämta uppgiftlämnandetyper
+      responses:
+        '200':
+          description: Förfrågan genomförd OK
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Referensdata'
+
+  /uppgiftlamnandetyp/{referensdata_id}:
+    get:
+      tags: [ ReferensdataController ]
+      operationId: getUppgiftlamnandetyp
+      summary: Hämta uppgiftlämnandetyp
+      description: Hämta uppgiftlämnandetyp
+      parameters:
+        - name: referensdata_id
+          in: path
+          required: true
+          description: Unikt ID för referensdata
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Förfrågan genomförd OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Referensdata'
+
 components:
   schemas:
 
