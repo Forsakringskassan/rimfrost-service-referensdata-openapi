@@ -1,3 +1,14 @@
+## 1.1.3 (2026-12-17)
+
+### Bug Fixes
+
+-  add some more referensdatatyper ([7574e](https://github.com/Forsakringskassan/rimfrost-service-referensdata-openapi/commit/7574ecb0e9701c1) Nils Elveros)  
+-  **deps**  update jackson monorepo to v2.23.1 ([1f763](https://github.com/Forsakringskassan/rimfrost-service-referensdata-openapi/commit/1f7638680f11778) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([6dace](https://github.com/Forsakringskassan/rimfrost-service-referensdata-openapi/commit/6dace6bf0e6a609) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([61c24](https://github.com/Forsakringskassan/rimfrost-service-referensdata-openapi/commit/61c24660e34576e) renovate[bot])  
 ## 1.1.2 (2026-10-27)
 
 ### Bug Fixes
