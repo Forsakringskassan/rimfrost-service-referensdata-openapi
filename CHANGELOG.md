@@ -1,3 +1,9 @@
+## 1.1.4 (2026-12-21)
+
+### Bug Fixes
+
+-  Add format uuid to referensdata_id path parameters and Referensdata.id ([d74a9](https://github.com/Forsakringskassan/rimfrost-service-referensdata-openapi/commit/d74a95aa011585c) Ulf Slunga)  
+
 ## 1.1.3 (2026-12-17)
 
 ### Bug Fixes
