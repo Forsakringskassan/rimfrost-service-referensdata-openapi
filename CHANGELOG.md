@@ -1,3 +1,9 @@
+## 1.1.5 (2026-12-22)
+
+### Bug Fixes
+
+-  remove format uuid from referensdata_id and Referensdata.id ([927aa](https://github.com/Forsakringskassan/rimfrost-service-referensdata-openapi/commit/927aa5ce596cb28) Ulf Slunga)  
+
 ## 1.1.4 (2026-12-21)
 
 ### Bug Fixes
